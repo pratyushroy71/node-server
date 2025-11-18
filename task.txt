@@ -1,0 +1,13 @@
+rest api - JSON
+
+GET /users - we will render html document
+GET/api/users - list of users in json
+
+GET /users/1 - get the user with ID 1
+
+POST /users - create new user
+
+PATCH /users/id -- edit the user
+
+DELETE /users/1 -- delete the user with id 1
+
